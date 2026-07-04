@@ -1,0 +1,39 @@
+{
+  "name": "fable-opus-10-80-10-orchestrator",
+  "version": "0.1.0",
+  "description": "Local-first 10-80-10 AI workflow orchestrator: scan your Mac for coding projects, generate audit packets for Fable 5 (strategy), Opus/Codex (execution), and Fable 5 again (review). Read-only by default. No API keys. No uploads.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "orchestrator": "./dist/cli.js"
+  },
+  "main": "dist/cli.js",
+  "engines": {
+    "node": ">=18.11"
+  },
+  "scripts": {
+    "build": "tsc",
+    "scan": "node dist/cli.js scan",
+    "audit": "node dist/cli.js audit",
+    "workspace": "node dist/cli.js workspace",
+    "demo": "node dist/cli.js demo",
+    "prepare": "tsc"
+  },
+  "keywords": [
+    "ai",
+    "claude",
+    "claude-code",
+    "codex",
+    "cursor",
+    "audit",
+    "cli",
+    "developer-tools",
+    "10-80-10",
+    "orchestrator",
+    "local-first"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

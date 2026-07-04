@@ -1,0 +1,17 @@
+# Build output
+dist/
+node_modules/
+
+# Generated audit output stays local — it may describe private projects.
+audits/*
+!audits/.gitkeep
+
+# Local config may contain personal directory paths.
+orchestrator.config.json
+
+# macOS
+.DS_Store
+
+# NOTE: examples/demo-project/.env is intentionally committed.
+# It contains an obviously fake value used to demonstrate secrets detection.
+!examples/demo-project/.env

@@ -1,0 +1,8 @@
+{
+  "roots": ["~/Projects", "~/Developer", "~/Documents/code", "~/Desktop"],
+  "out": "./audits",
+  "maxDepth": 4,
+  "ignore": ["Downloads", "Backups", "node_modules_old"],
+  "topN": 10,
+  "maxFilesPerProject": 8000
+}

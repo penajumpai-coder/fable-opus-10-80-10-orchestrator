@@ -1,0 +1,12 @@
+{
+  "name": "demo-taskboard-api",
+  "version": "0.3.0",
+  "description": "Fake demo project used by `npm run demo` — a small Express task API with deliberate audit findings (no tests, no CI, .env present).",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  }
+}

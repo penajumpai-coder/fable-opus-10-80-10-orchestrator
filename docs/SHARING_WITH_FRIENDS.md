@@ -15,7 +15,7 @@ AI-era projects — which, let's be honest, is most of us now.
 Just the repo link, plus these three commands:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fable-opus-10-80-10-orchestrator.git
+git clone https://github.com/penajumpai-coder/fable-opus-10-80-10-orchestrator.git
 cd fable-opus-10-80-10-orchestrator && npm install && npm run build
 npm run demo
 ```

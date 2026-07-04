@@ -63,7 +63,7 @@ See [docs/SAFETY_AND_PRIVACY.md](docs/SAFETY_AND_PRIVACY.md) for details.
 Requires Node.js ≥ 18.11 (`brew install node` if needed).
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/fable-opus-10-80-10-orchestrator.git
+git clone https://github.com/penajumpai-coder/fable-opus-10-80-10-orchestrator.git
 cd fable-opus-10-80-10-orchestrator
 npm install
 npm run build
